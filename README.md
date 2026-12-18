@@ -70,7 +70,7 @@ Ljudnivå och batteritid mäts under betatestet och läggs till här.
 - Sorl saknar radio, mikrofon och nätverk och kan därför inte spela in eller skicka vidare något som sägs i rummet.
 - USB-C används för ström och för att uppdatera firmware. När Sorl är igång syns den inte som någon USB-enhet i datorn.
 - Det enda som sparas i enheten är volym, antal röster och om lysdioden är tänd.
-- Prototypen tar i dag emot osignerad firmware via USB. Planerat: signerad firmware som enheten kontrollerar vid varje start, så att bara firmware från Lönnskrift kan köras.
+- Prototypen tar i dag emot osignerad firmware via USB.
 
 ### Rapportera sårbarheter
 
@@ -80,13 +80,19 @@ Har du hittat en säkerhetsbrist? Rapportera den privat via fliken **Security** 
 
 Kretsschema, källkod och ljudbibliotek publiceras inte. Ljudbiblioteket är viktigast att skydda: den som vet exakt vilka ljud som spelas kan i princip räkna bort dem ur en inspelning.
 
-## Kvar innan försäljning
+## Utveckling
 
-- [ ] Test av första prototypkortet (rev A)
+- [x] Kretsschema och kretskort för första prototypen (rev A) konstruerade
+- [x] Prototypkort tillverkade och monterade
+- [x] Prototypkapsling 3D-printad
+- [x] Firmware för prototypen skriven
+- [x] Första ljudbiblioteket med svenskt tal klart
+- [ ] Test av första prototypkortet (rev A), pågår
+- [ ] Andra versionen av kretskort och kapsling (rev B)
 - [ ] Mätning av ljudnivå, maskeringseffekt och batteritid
 - [ ] Betatest
+- [ ] Signerad firmware som enheten kontrollerar vid varje start, så att bara firmware från Lönnskrift kan köras
 - [ ] EMC-provning och CE-märkning
-- [ ] Signerad firmware
 
 ## Kontakt
 
