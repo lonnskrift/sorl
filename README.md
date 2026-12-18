@@ -12,6 +12,12 @@ Sorl spelar upp flera röster som pratar i mun på varandra, i slumpmässig ordn
 
 Ljudet skapas i enheten. Ingenting spelas in och ingenting skickas någonstans.
 
+## Passar för
+
+- Ledningsgrupps-, styrelse- och krisledningsmöten
+- Förhandlingar och känsliga personalsamtal
+- Möten på resa, i hotellrum och i tillfälliga lokaler
+
 ## Det här försvårar Sorl
 
 - Avlyssning via mikrofoner nära Sorl, till exempel i telefoner, datorer och smarta högtalare på mötesbordet.
@@ -82,21 +88,23 @@ Kretsschema, källkod och ljudbibliotek publiceras inte. Ljudbiblioteket är vik
 
 ## Utveckling
 
-- [x] Kretsschema och kretskort för första prototypen (rev A) konstruerade
-- [x] Prototypkort tillverkade och monterade
-- [x] Prototypkapsling 3D-printad
-- [x] Firmware för prototypen skriven
-- [x] Första ljudbiblioteket med svenskt tal klart
-- [ ] Test av första prototypkortet (rev A), pågår
-- [ ] Andra versionen av kretskort och kapsling (rev B)
+- [x] Första prototypen framtagen: kretskort, kapsling och firmware
+- [x] Första ljudbiblioteket med svenskt tal
+- [ ] Test av prototypen (pågår)
+- [ ] Förbättrad prototyp inför betatestet
 - [ ] Mätning av ljudnivå, maskeringseffekt och batteritid
 - [ ] Betatest
 - [ ] Signerad firmware som enheten kontrollerar vid varje start, så att bara firmware från Lönnskrift kan köras
 - [ ] EMC-provning och CE-märkning
+- [ ] Försäljningsstart
 
 ## Kontakt
 
 Vill du testa Sorl eller veta mer? Hör av dig via [lonnskrift.se](https://lonnskrift.se).
+
+## Tack
+
+Tack till Fab Lab Halmstad vid Högskolan i Halmstad för hjälpen med att 3D-printa prototypens kapsling.
 
 ## Rättigheter
 
