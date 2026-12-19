@@ -10,6 +10,11 @@ Här beskrivs varje version av Sorl P1: vad som ingår, vad som är testat och v
 
 ![Sorl P1 rev A under test med högtalare och batterihållare](bilder/sorl-p1-rev-a-prototyp.jpg)
 
+**Film:** rev A spelar sorl på batterier. Slå på ljudet.
+
+<!-- Dra in filmen sorl-p1-rev-a-test.mp4 på tomraden nedanför i GitHubs redigerare. -->
+
+
 Den första versionen av kretskort, kapsling och firmware. Två kretskort är tillverkade och monterade, och kapslingen är 3D-printad.
 
 ### Innehåll
