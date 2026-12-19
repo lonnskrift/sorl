@@ -1,5 +1,7 @@
 # Sorl P1
 
+![3D-modell av Sorl P1, första prototypen](bilder/sorl-p1-rev-a-3d.png)
+
 Sorl P1 försvårar obehörig avlyssning och överhörning genom att maskera tal med ett sorl av röster. Den ryms i fickan, drivs med batterier och saknar radio, mikrofon och nätverk.
 
 En produkt från [Lönnskrift](https://lonnskrift.se).
@@ -97,6 +99,14 @@ Kretsschema, källkod och ljudbibliotek publiceras inte. Ljudbiblioteket är vik
 - [ ] Signerad firmware som enheten kontrollerar vid varje start, så att bara firmware från Lönnskrift kan köras
 - [ ] EMC-provning och CE-märkning
 - [ ] Försäljningsstart
+
+## Revisioner
+
+| Revision | Datum | Status |
+|---|---|---|
+| Rev A | December 2026 | Första prototypen. Fungerar och testas. |
+
+Vad varje revision innehåller, vad som är testat och kända brister finns i [REVISIONER.md](REVISIONER.md).
 
 ## Kontakt
 
