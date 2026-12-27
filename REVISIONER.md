@@ -21,7 +21,8 @@ Den första versionen av kretskort, kapsling och firmware. Två kretskort är ti
 
 - Kretskort med mikrokontroller (RP2350), klass D-förstärkare och strömförsörjning från 3 × AA eller USB-C
 - 3D-printad kapsling med plats för kretskort, högtalare och batterihållare
-- Firmware med 5–8 samtidiga röster, 16 volymsteg, diskret läge och batterivakt
+- Firmware med 7 samtidiga röster, 16 volymsteg, diskret läge och batterivakt
+- Ljudbibliotek med inspelat svenskt tal från 42 talare, lika många kvinnor som män
 
 ### Testat
 

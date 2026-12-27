@@ -47,7 +47,6 @@ Sorl ersätter inte de skyddsåtgärder som gäller för säkerhetsskyddsklassif
 | Tryck på VOL+ eller VOL− | Volymen ändras ett steg. Ett rött blink betyder att du har nått lägsta eller högsta läget. |
 | Håll VOL+ eller VOL− intryckt | Volymen ändras steg för steg tills du släpper. |
 | Håll båda knapparna i två sekunder | Diskret läge: lysdioden släcks. Gör samma sak igen för att tända den. |
-| Håll VOL− när du slår på | Antalet röster ökar ett steg: 5, 6, 7, 8 och sedan 5 igen. Lysdioden blinkar det nya antalet. |
 
 Inställningarna sparas automatiskt och finns kvar nästa gång du slår på Sorl.
 
@@ -63,7 +62,7 @@ Inställningarna sparas automatiskt och finns kvar nästa gång du slår på Sor
 
 | Egenskap | Värde |
 |---|---|
-| Maskering | 5–8 samtidiga röster med svenskt tal, 7 som standard |
+| Maskering | 7 samtidiga röster, inspelat svenskt tal |
 | Volym | 16 steg om 2,5 dB |
 | Högtalare | 36 mm, 1 W |
 | Strömförsörjning | 3 × AA eller USB-C (USB laddar inte batterierna) |
@@ -77,7 +76,7 @@ Ljudnivå och batteritid mäts under betatestet och läggs till här.
 
 - Sorl saknar radio, mikrofon och nätverk och kan därför inte spela in eller skicka vidare något som sägs i rummet.
 - USB-C används för ström och för att uppdatera firmware. När Sorl är igång syns den inte som någon USB-enhet i datorn.
-- Det enda som sparas i enheten är volym, antal röster och om lysdioden är tänd.
+- Det enda som sparas i enheten är volymen och om lysdioden är tänd.
 - Prototypen tar i dag emot osignerad firmware via USB.
 
 ### Rapportera sårbarheter
