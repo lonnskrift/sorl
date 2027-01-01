@@ -1,6 +1,8 @@
 # Sorl P1
 
-![3D-modell av Sorl P1, första prototypen](bilder/sorl-p1-rev-a-3d.png)
+![Sorl P1 på ett bord, driven av en powerbank via USB-C](bilder/sorl-p1-rev-a-rendering.jpg)
+
+<sub>Rendering av prototypen Sorl P1 rev A, här driven av en powerbank via USB-C.</sub>
 
 Sorl P1 försvårar obehörig avlyssning och överhörning genom att maskera tal med ett sorl av röster. Den ryms i fickan, drivs med batterier och saknar radio, mikrofon och nätverk.
 
